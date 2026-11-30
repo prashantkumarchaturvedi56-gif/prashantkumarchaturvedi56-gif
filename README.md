@@ -112,6 +112,16 @@
 
 ---
 
+## 🐍 My Contribution Journey
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/prashantkumarchaturvedi56-gif/prashantkumarchaturvedi56-gif/output/github-contribution-grid-snake.svg" alt="Purple contribution snake"/>
+
+</div>
+
+---
+
 
 ## 🤝 Connect With Me
 
