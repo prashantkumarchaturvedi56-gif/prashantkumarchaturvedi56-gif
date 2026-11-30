@@ -86,17 +86,19 @@
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prashantkumarchaturvedi56-gif&show_icons=true&theme=tokyonight&title_color=C084FC&icon_color=A855F7&border_color=6D28D9&bg_color=0D1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=prashantkumarchaturvedi56-gif&show_icons=true&theme=tokyonight&title_color=C084FC&icon_color=A855F7&border_color=6D28D9&bg_color=0D1117&include_all_commits=true&count_private=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashantkumarchaturvedi56-gif&layout=compact&theme=tokyonight&title_color=C084FC&border_color=6D28D9&bg_color=0D1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashantkumarchaturvedi56-gif&layout=compact&theme=tokyonight&title_color=C084FC&border_color=6D28D9&bg_color=0D1117"/>
 
 </div>
 
 ---
+
 
 ## 🔥 Contribution Streak
 
