@@ -35,9 +35,6 @@
 ### 💻 Programming Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,csharp&theme=dark"/>
-</p>
-<p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,cs,js,ts&theme=dark" />
 </p>
 
