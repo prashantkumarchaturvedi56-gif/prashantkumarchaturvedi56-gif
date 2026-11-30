@@ -71,18 +71,20 @@
 
 ---
 
-## 📂 Featured Repositories
 
-| Repository | Focus |
-|---|---|
-| [ML-BASIC-STATS](https://github.com/prashantkumarchaturvedi56-gif/ML-BASIC-STATS) | Machine Learning |
-| [E-comm](https://github.com/prashantkumarchaturvedi56-gif/E-comm) | Web Development |
-| [CrisisApp](https://github.com/prashantkumarchaturvedi56-gif/CrisisApp) | Crisis Response |
-| [QuizSystem](https://github.com/prashantkumarchaturvedi56-gif/QuizSystem) | Python |
-| [Registrationsystem](https://github.com/prashantkumarchaturvedi56-gif/Registrationsystem) | Python |
-| [PythonBasics](https://github.com/prashantkumarchaturvedi56-gif/PythonBasics) | Python Fundamentals |
+## 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| 🎓 **EventSphere** | Full-stack event management, bookings, attendance and analytics | .NET, React, SQL Server |
+| 🔐 **TasdiqCert** | Secure digital certificate and document verification | MERN, SHA-256, QR |
+| 📚 [RGPV Study Companion](https://github.com/prashantkumarchaturvedi56-gif/RGPV-study-companion) | Academic resources, notes, PYQs and syllabus | Web Development |
+| 🧩 **DSA Solutions** | Data structures, algorithms and coding interview preparation | Java |
+| 🤖 [ML-BASIC-STATS](https://github.com/prashantkumarchaturvedi56-gif/ML-BASIC-STATS) | Machine learning and statistical analysis | Python, Jupyter |
+| 🛡️ [CrisisApp](https://github.com/prashantkumarchaturvedi56-gif/CrisisApp) | Crisis response application | Mobile Development |
 
 ---
+
 
 ## 📊 GitHub Statistics
 
