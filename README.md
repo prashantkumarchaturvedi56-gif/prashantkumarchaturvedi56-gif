@@ -41,13 +41,14 @@
 ### 🌐 Web Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,dotnet&theme=dark" />
 </p>
 
 ### 🗄️ Databases
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="SQL Server" />
 </p>
 
 ### 🤖 Artificial Intelligence & Machine Learning
@@ -59,7 +60,7 @@
 ### ⚙️ Tools & Cloud Technologies
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,azure&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,postman,azure&theme=dark" />
 </p>
 
 ---
