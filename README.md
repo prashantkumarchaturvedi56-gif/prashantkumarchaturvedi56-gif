@@ -67,6 +67,7 @@
 ## 🏆 Certifications
 
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-Certified_System_Administrator-8B5CF6?style=for-the-badge)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-Certified_System_Developer-8B5CF6?style=for-the-badge)
 
 ---
 
