@@ -106,12 +106,6 @@
 ---
 
 
-## 📈 Contribution Activity
-
-[![Prashant's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=prashantkumarchaturvedi56-gif&theme=react-dark&bg_color=0D1117&color=C084FC&line=A855F7&point=FFFFFF&area=true&hide_border=true)](https://github.com/prashantkumarchaturvedi56-gif)
-
----
-
 ## 🐍 My Contribution Journey
 
 <div align="center">
